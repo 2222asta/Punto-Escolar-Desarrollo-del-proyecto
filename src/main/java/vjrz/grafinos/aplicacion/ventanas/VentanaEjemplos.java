@@ -21,5 +21,10 @@ public class VentanaEjemplos {
         tres.setOnAction(e -> VentanaResultado.mostrar(categoria, 3, escenario));
         
         regresar.setOnAction(e -> VentanaMenu.mostrar(escenario));
+        
+        VBox contenido = new VBox(15, titulo, uno, dos, tres, regresar);
+        contenido.setAlignment(Pos.CENTER);
+
+        escenario.setScene(new Scene(contenido, 800, 500));
     }
 }
