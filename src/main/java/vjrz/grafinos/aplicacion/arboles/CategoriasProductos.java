@@ -22,8 +22,6 @@ public class CategoriasProductos {
         return "Categoria: " + raiz.nombre
             + "\nSubcategorias: " + raiz.izquierda.nombre
             + ", " + raiz.derecha.nombre;
-        
-        
     }
 
 }
