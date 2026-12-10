@@ -10,5 +10,8 @@ import javafx.stage.Stage;
 public class VentanaResultado {
     public static void mostrar(String categoria, int numero, Stage escenario) {
         String resultado = "Ejemplo pendiente de implementar.";
+        Label titulo = new Label("Resultado del ejemplo " + numero);
+        Label texto = new Label(resultado);
+        Button regresar = new Button("Regresar");
     }
 }
