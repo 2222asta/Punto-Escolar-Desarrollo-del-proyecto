@@ -9,6 +9,11 @@ import javafx.stage.Stage;
 
 public class VentanaEjemplos {
     public static void mostrar(String categoria, Stage escenario) {
-    
+        Label titulo = new Label("Ejemplos de " + categoria);
+
+        Button uno = new Button("Ejemplo 1");
+        Button dos = new Button("Ejemplo 2");
+        Button tres = new Button("Ejemplo 3");
+        Button regresar = new Button("Regresar");
     }
 }
