@@ -5,6 +5,6 @@ import java.util.Queue;
 
 public class ColaClientes {
     public static String ejecutar() {
-        
+        Queue<String> clientes = new LinkedList<>();
     }
 }
