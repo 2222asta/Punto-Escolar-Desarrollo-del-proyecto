@@ -10,5 +10,12 @@ public class RecorridoProductos {
             this.producto = producto;
         }
     }
+    static void inorden(Nodo nodo, StringBuilder resultado) {
+        if (nodo != null) {
+            inorden(nodo.izquierda, resultado);
+            resultado.append(nodo.producto).append("\n");
+            inorden(nodo.derecha, resultado);
+        }
+    }
 
 }
