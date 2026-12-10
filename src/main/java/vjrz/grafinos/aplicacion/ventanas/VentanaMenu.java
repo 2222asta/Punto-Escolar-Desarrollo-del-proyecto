@@ -11,5 +11,9 @@ public class VentanaMenu {
         Label titulo = new Label("Punto Escolar");
         Label subtitulo = new Label("Todo para tus estudios en un solo lugar");
         
+        Button lineales = new Button("Estructuras lineales");
+        Button arboles = new Button("Arboles");
+        Button grafos = new Button("Grafos");
+        Button ordenamiento = new Button("Ordenamiento y busqueda");
     }
 }
