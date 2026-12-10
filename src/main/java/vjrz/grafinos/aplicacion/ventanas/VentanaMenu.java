@@ -8,6 +8,8 @@ import javaFx.scene.layout.VBox;
 import javaFx.stage.Stage;
 public class VentanaMenu {
     public static void mostrar(Stage escenario){
+        Label titulo = new Label("Punto Escolar");
+        Label subtitulo = new Label("Todo para tus estudios en un solo lugar");
         
     }
 }
