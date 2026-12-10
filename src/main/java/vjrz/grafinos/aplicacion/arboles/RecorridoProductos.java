@@ -23,5 +23,12 @@ public class RecorridoProductos {
 
         raiz.izquierda = new Nodo("Borrador");
         raiz.derecha = new Nodo("Pluma");
+        
+        StringBuilder resultado = new StringBuilder();
+
+        inorden(raiz, resultado);
+
+        return "Productos:\n" + resultado;
+    }
 
 }
