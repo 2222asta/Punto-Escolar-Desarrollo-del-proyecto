@@ -38,6 +38,14 @@ public class ArbolPrecios {
         }
 
         return buscar(raiz.derecha, precio);
-}
+    }
+    
+    public static String ejecutar() {
+        Nodo raiz = null;
+
+        raiz = insertar(raiz, 35);
+        raiz = insertar(raiz, 8);
+        raiz = insertar(raiz, 12);
+        raiz = insertar(raiz, 180);
 
 }
