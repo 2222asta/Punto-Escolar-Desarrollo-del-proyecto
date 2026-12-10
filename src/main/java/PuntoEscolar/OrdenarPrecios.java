@@ -8,6 +8,17 @@ package PuntoEscolar;
  *
  * @author PC
  */
+import java.util.Arrays;
+
 public class OrdenarPrecios {
-    
+
+    public static String ejecutar() {
+
+        int[] precios = {35, 8, 180, 12, 15};
+
+        Arrays.sort(precios);
+
+        return "Precios ordenados:\n"
+                + Arrays.toString(precios);
+    }
 }
