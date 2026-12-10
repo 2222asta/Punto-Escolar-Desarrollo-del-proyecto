@@ -17,5 +17,11 @@ public class RecorridoProductos {
             inorden(nodo.derecha, resultado);
         }
     }
+    
+    public static String ejecutar() {
+        Nodo raiz = new Nodo("Cuaderno");
+
+        raiz.izquierda = new Nodo("Borrador");
+        raiz.derecha = new Nodo("Pluma");
 
 }
