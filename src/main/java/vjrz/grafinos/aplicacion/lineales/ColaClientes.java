@@ -12,5 +12,7 @@ public class ColaClientes {
         clientes.offer("Carlos");
         
         String atendido = clientes.poll();
+        
+        return "Clientes pendientes: " + clientes + "\nCliente atendido: " + atendido;
     }
 }
