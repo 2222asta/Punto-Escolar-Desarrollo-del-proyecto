@@ -9,5 +9,26 @@ package PuntoEscolar;
  * @author PC
  */
 public class BuscarUtil {
-    
+
+    public static String ejecutar() {
+
+        String[] utiles = {
+            "Cuaderno", "Lapiz", "Borrador", "Regla"
+        };
+
+        String buscado = "Lapiz";
+        boolean encontrado = false;
+
+        for (String util : utiles) {
+
+            if (util.equalsIgnoreCase(buscado)) {
+                encontrado = true;
+                break;
+            }
+        }
+
+        return encontrado
+                ? "El producto " + buscado + " fue encontrado."
+                : "Producto no encontrado.";
+    }
 }
