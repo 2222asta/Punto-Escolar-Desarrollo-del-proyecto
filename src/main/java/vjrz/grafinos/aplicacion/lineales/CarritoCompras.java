@@ -9,5 +9,7 @@ public class CarritoCompras {
         carrito.push("Cuaderno");
         carrito.push("Pluma");
         carrito.push("Mochila");
+        
+        String eliminado = carrito.pop();
     }
 }
