@@ -15,5 +15,9 @@ public class VentanaEjemplos {
         Button dos = new Button("Ejemplo 2");
         Button tres = new Button("Ejemplo 3");
         Button regresar = new Button("Regresar");
+        
+        uno.setOnAction(e -> VentanaResultado.mostrar(categoria, 1, escenario));
+        dos.setOnAction(e -> VentanaResultado.mostrar(categoria, 2, escenario));
+        tres.setOnAction(e -> VentanaResultado.mostrar(categoria, 3, escenario));
     }
 }
