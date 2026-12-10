@@ -19,6 +19,10 @@ public class CategoriasProductos {
         raiz.izquierda.izquierda = new Nodo("Lapices");
         raiz.izquierda.derecha = new Nodo("Plumas");
         
+        return "Categoria: " + raiz.nombre
+            + "\nSubcategorias: " + raiz.izquierda.nombre
+            + ", " + raiz.derecha.nombre;
+        
         
     }
 
