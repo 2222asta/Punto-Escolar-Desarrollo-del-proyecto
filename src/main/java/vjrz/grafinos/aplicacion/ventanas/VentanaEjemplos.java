@@ -8,5 +8,7 @@ import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
 public class VentanaEjemplos {
-
+    public static void mostrar(String categoria, Stage escenario) {
+    
+    }
 }
