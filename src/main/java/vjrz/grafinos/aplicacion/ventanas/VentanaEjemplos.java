@@ -19,5 +19,7 @@ public class VentanaEjemplos {
         uno.setOnAction(e -> VentanaResultado.mostrar(categoria, 1, escenario));
         dos.setOnAction(e -> VentanaResultado.mostrar(categoria, 2, escenario));
         tres.setOnAction(e -> VentanaResultado.mostrar(categoria, 3, escenario));
+        
+        regresar.setOnAction(e -> VentanaMenu.mostrar(escenario));
     }
 }
