@@ -16,5 +16,10 @@ public class VentanaResultado {
         Button regresar = new Button("Regresar");
         
         regresar.setOnAction(e -> VentanaEjemplos.mostrar(categoria, escenario));
+        
+        VBox contenido = new VBox(15, titulo, texto, regresar);
+        contenido.setAlignment(Pos.CENTER);
+
+        escenario.setScene(new Scene(contenido, 800, 500));
     }
 }
