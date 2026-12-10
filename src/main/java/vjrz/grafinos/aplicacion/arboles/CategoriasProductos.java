@@ -15,6 +15,11 @@ public class CategoriasProductos {
         
         raiz.izquierda = new Nodo("Escritura");
         raiz.derecha = new Nodo("Accesorios");
+        
+        raiz.izquierda.izquierda = new Nodo("Lapices");
+        raiz.izquierda.derecha = new Nodo("Plumas");
+        
+        
     }
 
 }
