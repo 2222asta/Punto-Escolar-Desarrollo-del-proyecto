@@ -12,5 +12,7 @@ public class ListaUtiles {
         utiles.add("Regla");
         
         utiles.remove("Borrador");
+        
+        return "Lista de utiles:\n" + utiles;
     }
 }
