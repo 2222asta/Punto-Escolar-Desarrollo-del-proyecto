@@ -1,7 +1,7 @@
 package vjrz.grafinos.aplicacion.principal;
 
-import javaFx.application.Application;
-import javaFx.stage.Stage;
+import javafx.application.Application;
+import javafx.stage.Stage;
 import vjrz.grafinos.aplicacion.ventanas.VentanaMenu;
 
 public class Main extends Application {

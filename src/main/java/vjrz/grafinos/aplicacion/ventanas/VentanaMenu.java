@@ -1,11 +1,11 @@
 package vjrz.grafinos.aplicacion.ventanas;
 
-import javaFx.geometry.Pos;
-import javaFx.scene.Scene;
-import javaFx.scene.control.Button;
-import javaFx.scene.control.Label;
-import javaFx.scene.layout.VBox;
-import javaFx.stage.Stage;
+import javafx.geometry.Pos;
+import javafx.scene.Scene;
+import javafx.scene.control.Button;
+import javafx.scene.control.Label;
+import javafx.scene.layout.VBox;
+import javafx.stage.Stage;
 public class VentanaMenu {
     public static void mostrar(Stage escenario){
         Label titulo = new Label("Punto Escolar");
@@ -23,7 +23,7 @@ public class VentanaMenu {
         
         VBox contenido = new VBox(15, titulo, subtitulo, lineales, arboles, grafos, ordenamiento);
         
-        contenido.setAligment(Pos.CENTER);
+        contenido.setAlignment(Pos.CENTER);
         
         escenario.setTitle("Punto Escolar");
         escenario.setScene(new Scene(contenido, 800,500));
