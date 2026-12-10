@@ -11,7 +11,7 @@ public class CategoriasProductos {
         }
     }
     public static String ejecutar() {
-        
+        Nodo raiz = new Nodo("Papeleria");
     }
 
 }
