@@ -15,5 +15,10 @@ public class VentanaMenu {
         Button arboles = new Button("Arboles");
         Button grafos = new Button("Grafos");
         Button ordenamiento = new Button("Ordenamiento y busqueda");
+        
+        lineales.setOnAction(e -> VentanaEjemplos.mostrar("Lineales", escenario));
+        arboles.setOnAction(e-> VentanaEjemplos.mostrar("Arboles", escenario));
+        grafos.setOnAction(e-> VentanaEjemplos.mostrar("Grafos", escenario));
+        ordenamiento.setOnAction(e-> VentanaEjemplos.mostrar("Ordenamiento", escenario));
     }
 }
