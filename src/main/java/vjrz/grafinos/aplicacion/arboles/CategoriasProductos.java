@@ -10,5 +10,8 @@ public class CategoriasProductos {
             this.nombre = nombre;
         }
     }
+    public static String ejecutar() {
+        
+    }
 
 }
