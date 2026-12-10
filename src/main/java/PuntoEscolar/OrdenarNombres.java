@@ -8,6 +8,19 @@ package PuntoEscolar;
  *
  * @author PC
  */
+import java.util.Arrays;
+
 public class OrdenarNombres {
-    
+
+    public static String ejecutar() {
+
+        String[] utiles = {
+            "Cuaderno", "Lapiz", "Borrador", "Regla"
+        };
+
+        Arrays.sort(utiles);
+
+        return "Utiles ordenados:\n"
+                + Arrays.toString(utiles);
+    }
 }
