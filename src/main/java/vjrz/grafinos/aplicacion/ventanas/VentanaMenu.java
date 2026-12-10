@@ -7,5 +7,7 @@ import javaFx.scene.control.Label;
 import javaFx.scene.layout.VBox;
 import javaFx.stage.Stage;
 public class VentanaMenu {
-    
+    public static void mostrar(Stage escenario){
+        
+    }
 }
