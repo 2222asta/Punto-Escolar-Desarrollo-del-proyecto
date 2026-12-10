@@ -11,5 +11,7 @@ public class CarritoCompras {
         carrito.push("Mochila");
         
         String eliminado = carrito.pop();
+        
+        return "Carrito: " + carrito + "\nProducto retirado: " + eliminado;
     }
 }
