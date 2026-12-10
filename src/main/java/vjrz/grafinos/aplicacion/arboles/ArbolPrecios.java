@@ -23,5 +23,21 @@ public class ArbolPrecios {
 
         return raiz;
     }
+    
+    static boolean buscar(Nodo raiz, int precio) {
+     if (raiz == null) {
+         return false;
+        }
+
+        if (raiz.precio == precio) {
+            return true;
+        }
+
+        if (precio < raiz.precio) {
+            return buscar(raiz.izquierda, precio);
+        }
+
+        return buscar(raiz.derecha, precio);
+}
 
 }
