@@ -47,5 +47,7 @@ public class ArbolPrecios {
         raiz = insertar(raiz, 8);
         raiz = insertar(raiz, 12);
         raiz = insertar(raiz, 180);
-
+        
+            return "Precio buscado: $12\n¿Existe?: " + buscar(raiz, 12);
+    }
 }
