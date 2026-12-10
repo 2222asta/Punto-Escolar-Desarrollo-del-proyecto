@@ -12,6 +12,9 @@ public class CategoriasProductos {
     }
     public static String ejecutar() {
         Nodo raiz = new Nodo("Papeleria");
+        
+        raiz.izquierda = new Nodo("Escritura");
+        raiz.derecha = new Nodo("Accesorios");
     }
 
 }
