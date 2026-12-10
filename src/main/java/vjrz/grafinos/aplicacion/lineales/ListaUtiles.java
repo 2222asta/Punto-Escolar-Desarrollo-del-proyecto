@@ -10,5 +10,7 @@ public class ListaUtiles {
         utiles.add("Lapiz");
         utiles.add("Borrador");
         utiles.add("Regla");
+        
+        utiles.remove("Borrador");
     }
 }
