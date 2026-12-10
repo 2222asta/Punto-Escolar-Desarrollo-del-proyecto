@@ -1,0 +1,14 @@
+package vjrz.grafinos.aplicacion.arboles;
+
+public class CategoriasProductos {
+
+    static class Nodo {
+        String nombre;
+        Nodo izquierda, derecha;
+
+        Nodo(String nombre) {
+            this.nombre = nombre;
+        }
+    }
+
+}
