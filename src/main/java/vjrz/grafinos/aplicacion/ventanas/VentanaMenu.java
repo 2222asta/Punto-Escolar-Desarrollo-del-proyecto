@@ -20,5 +20,13 @@ public class VentanaMenu {
         arboles.setOnAction(e-> VentanaEjemplos.mostrar("Arboles", escenario));
         grafos.setOnAction(e-> VentanaEjemplos.mostrar("Grafos", escenario));
         ordenamiento.setOnAction(e-> VentanaEjemplos.mostrar("Ordenamiento", escenario));
+        
+        VBox contenido = new VBox(15, titulo, subtitulo, lineales, arboles, grafos, ordenamiento);
+        
+        contenido.setAligment(Pos.CENTER);
+        
+        escenario.setTitle("Punto Escolar");
+        escenario.setScene(new Scene(contenido, 800,500));
+        escenario.show();
     }
 }
