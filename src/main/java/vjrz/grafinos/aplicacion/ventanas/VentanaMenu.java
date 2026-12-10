@@ -1,0 +1,11 @@
+package vjrz.grafinos.aplicacion.ventanas;
+
+import javaFx.geometry.Pos;
+import javaFx.scene.Scene;
+import javaFx.scene.control.Button;
+import javaFx.scene.control.Label;
+import javaFx.scene.layout.VBox;
+import javaFx.stage.Stage;
+public class VentanaMenu {
+    
+}
