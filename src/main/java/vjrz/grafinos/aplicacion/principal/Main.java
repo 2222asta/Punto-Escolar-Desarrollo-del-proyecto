@@ -8,8 +8,8 @@ public class Main extends Application {
     @Override
     public void start(Stage escenario){
         VentanaMenu.mostrar(escenario);
-        public static void main(String[] args){
-            launch(args);
-        }
+    }
+    public static void main(String[] args){
+    launch(args);
     }
 }
