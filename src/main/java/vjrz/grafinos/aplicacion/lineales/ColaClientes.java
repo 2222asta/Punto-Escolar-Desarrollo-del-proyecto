@@ -10,5 +10,7 @@ public class ColaClientes {
         clientes.offer("Ana");
         clientes.offer("Luis");
         clientes.offer("Carlos");
+        
+        String atendido = clientes.poll();
     }
 }
